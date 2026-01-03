@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+.header {
+  background-color: purple;
+  height: 15vh;
+  font-size: 55px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+h1 {
+  font-size: 50px;
+}
+button {
+  font-size: 40px;
+}
+.game-container {
+  padding: 5px;
+}
+
+.txt {
+  font-size: 50px;
+  font-weight: bold;
+  font-style: italic;
+}
+button {
+  background-color: greenyellow;
+  padding: 10px;
+  margin-bottom: 30px;
+  border: 1px solid green;
+}
+
+.reset-btn {
+  background-color: red;
+  color: #fff;
+  border: 1px solid maroon;
+}
